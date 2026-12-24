@@ -2,11 +2,12 @@
 // Exported by export_levels.py
 
 const uint8_t difficulty_list[] = {
+	AUTO,	// autoplayarea
 	AUTO,	// movie
 	EASY,	// groundtoretray
-	EASY,	// madness
 	EASY,	// feather
 	EASY,	// doubletripletrial
+	NORMAL,	// pipes
 	NORMAL,	// short_kings
 	NORMAL,	// nicktoons
 	NORMAL,	// cosmicdolphin
@@ -37,14 +38,16 @@ const uint8_t difficulty_list[] = {
 	DEMON,	// chaozimpact
 	DEMON,	// solarcircles
 	DEMON,	// futurefunkfix
+	DEMON,	// finalfantasy
 };
 
 const uint8_t stars_list[] = {
+	1,	// autoplayarea
 	1,	// movie
 	2,	// groundtoretray
-	2,	// madness
 	2,	// feather
 	2,	// doubletripletrial
+	3,	// pipes
 	3,	// short_kings
 	3,	// nicktoons
 	3,	// cosmicdolphin
@@ -75,4 +78,5 @@ const uint8_t stars_list[] = {
 	10,	// chaozimpact
 	10,	// solarcircles
 	10,	// futurefunkfix
+	10,	// finalfantasy
 };

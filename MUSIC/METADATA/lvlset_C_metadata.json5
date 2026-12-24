@@ -24,6 +24,21 @@
 			}
 		},
 		{
+			fmsSongName: "Dry Out",
+			lowerText: "DRY OUT",
+			originalArtistText: "DJVI",
+			vsSystemEnabled: true,
+			nsfData: {
+				trackLabel: "Dry Out",
+				trackAuthor: {
+					original: "DJVI",
+					cover: "UserSniper"
+				},
+				durationNTSC: 81433,
+				durationPAL: 97880
+			}
+		},
+		{
 			fmsSongName: "Cycles",
 			lowerText: "CYCLES",
 			originalArtistText: "DJVI",
@@ -61,11 +76,13 @@
 			lowerText: "EXPEDITION",
 			originalArtistText: "SEAGLOWINGPRO",
 		},
+		/*
 		{
 			fmsSongName: "C Madness",
 			lowerText: "C MADNESS",
 			originalArtistText: "FOREVERBOUND",
 		},
+		*/
 		{
 			fmsSongName: "Carefree Victory (Remix)",
 			upperText: "CAREFREE",
@@ -131,6 +148,12 @@
 			upperText: "GROUND TO",
 			lowerText: "RETRAY",
 			originalArtistText: "DETIOUS   SGP",
+		},
+		{
+			fmsSongName: "Her Name Is Lady cut",
+			upperText: "HER NAME IS",
+			lowerText: "YUBIN LADY",
+			originalArtistText: "TREE PALM",
 		},
 		{
 			fmsSongName: "Load",
